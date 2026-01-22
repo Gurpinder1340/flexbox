@@ -1,0 +1,85 @@
+/* 
+TODO: Add styles to match the layout in the image.
+Note: you should only need to use flexbox properties and margin/padding to create the layout.
+*/
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center; 
+    padding: 20px;
+}
+
+nav {
+    display: flex;
+    margin-left: 20px;
+}
+
+nav a {
+    margin-right: 15px;
+}
+
+.user-actions {
+    display: flex;
+}
+
+ .user-actions button {
+    margin-left: 10px;
+ }
+
+
+.card-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin: 10px;
+}
+
+.features {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.feature-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 10px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 25px;
+
+}
+
+.footer-section {
+    display: flex;
+    flex-direction: column;
+}
+
+.hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+
+}
+
+
+
+
+
+/* 
+Challenge: Use flexbox in media queries to create a responsive layout 
+*/
